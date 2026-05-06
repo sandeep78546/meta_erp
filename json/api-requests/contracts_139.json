@@ -1,0 +1,349 @@
+{
+    "id": 139,
+    "stageContractId": 1,
+    "orderCode": "MEBRA2024-0139",
+    "description": "Purchase only Contract",
+    "paymentTerms": "30 DAYS",
+    "salesInvoiceNumber": null,
+    "salesInvoiceDate": null,
+    "salesOrder": null,
+    "countryOfOrigin": {
+        "id": 2,
+        "name": "United Kingdom",
+        "alpha2": "UK",
+        "alpha3": "GBR",
+        "region": "Europe",
+        "subRegion": null,
+        "intermediateRegion": null,
+        "currencyName": "Pound sterling",
+        "currencyCode": "GBR",
+        "currencySymbol": "£",
+        "vat": 10.0,
+        "active": true,
+        "version": 0
+    },
+    "cityOfOrigin": null,
+    "countryOfDelivery": {
+        "id": 1,
+        "name": "Brazil",
+        "alpha2": "BR",
+        "alpha3": "BRA",
+        "region": "South-America",
+        "subRegion": null,
+        "intermediateRegion": null,
+        "currencyName": "Brazilian Real",
+        "currencyCode": "BRL",
+        "currencySymbol": "R$",
+        "vat": 10.0,
+        "active": true,
+        "version": 0
+    },
+    "cityOfDelivery": null,
+    "currency": "USD",
+    "type": "BUY",
+    "dueDate": 1710103529,
+    "tags": [],
+    "purchaseCompany": 1,
+    "salesCompany": null,
+    "buyerContract": {
+        "id": 125,
+        "contactId": 2,
+        "contactPersonId": 2,
+        "shippingAddressId": 2,
+        "productContracts": [],
+        "version": 0
+    },
+    "sellerContract": null,
+    "qualityCheck": null,
+    "packing": null,
+    "suppliesNote": null,
+    "customerPurchaseOrder": null,
+    "deliveryTerms": "Incoterms text",
+    "modeOfPayment": "Cash",
+    "generatedFiles": [
+        {
+            "id": 243,
+            "name": "PURCHASE_ORDER",
+            "templateId": 1,
+            "content": "PGh0bWw+Cjxib2R5PgogICAgPGRpdiBzdHlsZT0iaGVpZ2h0OiAyNjdtbTsgd2lkdGg6IDE4MG1tOyBmb250LWZhbWlseTogQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZjsgcGFkZGluZzowcHggOyBmb250LXNpemU6IDEycHg7IGxpbmUtaGVpZ2h0OiAxLjZlbTsgZm9udC13ZWlnaHQ6IDUwMDsiPgoKICAgICAgICA8ZGl2PjxpbWcgc3JjPSJodHRwOi8vbG9jYWxob3N0OjkxOTEvZXJwLWFwaS9maWxlcy9tZXRhZW50ZXJwcmljZXMucG5nIiAvPjwvZGl2PgogICAgICAgIDxicj48YnI+CgogICAgICAgIDxkaXY+PGgyIHN0eWxlPSJ0ZXh0LWFsaWduOiBjZW50ZXI7Ij5QdXJjaGFzZSBPcmRlcjwvaDI+PC9kaXY+CiAgICAgICAgCiAgICAgICAgPGRpdiBzdHlsZT0iYm9yZGVyLWJvdHRvbTogIzk5OSBzb2xpZCAycHg7IG1hcmdpbjogMTBweCAwcHgiPiA8L2Rpdj4KCiAgICAgICAgPHRhYmxlIHN0eWxlPSJmb250LXNpemU6IDEycHg7IHdpZHRoOjEwMCUiPgogICAgICAgICAgICA8dGJvZHk+CiAgICAgICAgICAgICAgICA8dHIgPgogICAgICAgICAgICAgICAgICAgIDx0ZCByb3dzcGFuPSI0IiB3aWR0aD0iNTAlIj4KICAgICAgICAgICAgICAgICAgICAgICAgPGI+Q1NOIFNJREVSw5pSR0lDQSBOQUNJT05BTDwvYj48YnI+CiAgICAgICAgICAgICAgICAgICAgICAgIFN0cmVldCBUd288YnI+CiAgICAgICAgICAgICAgICAgICAgICAgIDExMTEyMjI8YnI+CiAgICAgICAgICAgICAgICAgICAgICAgIENvcnJvaW9zPGJyPgogICAgICAgICAgICAgICAgICAgICAgICBBbWF6b248YnI+CiAgICAgICAgICAgICAgICAgICAgICAgIDI4NTUtNTgyPGJyPgogICAgICAgICAgICAgICAgICAgICAgICBCcmF6aWw8YnI+CiAgICAgICAgICAgICAgICAgICAgPC90ZD4KICAgICAgICAgICAgICAgICAgICA8dGQgd2lkdGg9IjcwcHgiPgogICAgICAgICAgICAgICAgICAgICAgICA8Yj5EYXRlOjwvYj4KICAgICAgICAgICAgICAgICAgICA8L3RkPgogICAgICAgICAgICAgICAgICAgIDx0ZD4KICAgICAgICAgICAgICAgICAgICAgICAgMTAvMDMvMjAyNAogICAgICAgICAgICAgICAgICAgIDwvdGQ+CiAgICAgICAgICAgICAgICA8L3RyPgogICAgICAgICAgICAgICAgPHRyPjx0ZD48Yj5PdXIgUmVmOjwvYj48L3RkPjx0ZD5NRUJSQTIwMjQtMDEzOSAoTUUpPC90ZD48L3RyPgogICAgICAgICAgICAgICAgPHRyPjx0ZD48Yj5BdHRuLiB0bzo8L2I+PC90ZD48dGQ+QnJ1bm8gZGUgSmVzdXMgTGltYTwvdGQ+PC90cj4KICAgICAgICAgICAgICAgIDx0cj48dGQ+PGI+TW9iIE5vOjwvYj48L3RkPjx0ZD45MzIgOTU4IDQzMSA1NTU8L3RkPjwvdHI+CiAgICAgICAgICAgIDwvdGJvZHk+CiAgICAgICAgPC90YWJsZT4KCiAgICAgICAgPGRpdiBzdHlsZT0iYm9yZGVyLWJvdHRvbTogIzk5OSBzb2xpZCAycHg7IG1hcmdpbjogMTBweCAwcHgiPiA8L2Rpdj4KCiAgICAgICAgRGVhciBCcnVubyBkZSBKZXN1cyBMaW1hLDxicj4KICAgICAgICBXZSBjb25maXJtIGhlcmV3aXRoIGhhdmluZyBib3VnaHQgZnJvbSB5b3UsIGluIGFjY29yZGFuY2Ugd2l0aCBvdXIgZ2VuZXJhbCBwdXJjaGFzaW5nIHRlcm1zLCB3aGljaCBhcmUgZ2l2ZW4gYmVsb3c6CiAgICAgICAgPGRpdiBzdHlsZT0iYm9yZGVyLWJvdHRvbTogIzk5OSBzb2xpZCAycHg7IG1hcmdpbjogMTBweCAwcHgiPiA8L2Rpdj4KCiAgICAgICAgPGRpdiBzdHlsZT0icGFkZGluZy1sZWZ0OjEyMHB4Ij4KICAgICAgICAgICAgPHRhYmxlIHN0eWxlPSJkaXNwbGF5OiBmbGV4OyBmb250LXNpemU6IDEycHg7IGxpbmUtaGVpZ2h0OiAxLjZlbTsiPgogICAgICAgICAgICAgICAgPHRib2R5IHN0eWxlPSJ3aWR0aDoxMDAlIj4KICAgICAgICAgICAgICAgICAgICA8dHI+CiAgICAgICAgICAgICAgICAgICAgICAgIDx0ZCBzdHlsZT0id2lkdGg6MTAlOyI+PGI+UHJvZHVjdDo8L2I+PC90ZD48dGQgc3R5bGU9IndpZHRoOjQwJTsiPjIyMiBBbHVtaW5pdW0gV2lyZXM8L3RkPgogICAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAgICAgICAgICAgICAgICAgPHRyPgogICAgICAgICAgICAgICAgICAgICAgICA8dGQ+PGI+UXVhbGl0eTo8L2I+PC90ZD48dGQ+TWF0ZXJpYWwgYXMgc2VlbiBhdCBwbGFudCBieSBNUiBCaWxhbCBBcnpvdW5pIGFuZCBNciBNb2hhbW1lZCBNb2hzaW48L3RkPgogICAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAgICAgICAgICAgICAgICAgPHRyPgogICAgICAgICAgICAgICAgICAgICAgICA8dGQ+PGI+UGFja2luZzo8L2I+PC90ZD48dGQ+RHJ1bXMgb24gUGFsbGV0cyBwcmVmZXJhYmx5IHNocmluayByYXBwZWQuPC90ZD4KICAgICAgICAgICAgICAgICAgICA8L3RyPgogICAgICAgICAgICAgICAgICAgIDx0cj4KICAgICAgICAgICAgICAgICAgICAgICAgPHRkPjxiPlF1YW50aXR5OjwvYj48L3RkPjx0ZD5BcHByb3hpbWF0ZWx5IDMuMCBvZiBBbHVtaW5pdW0gV2lyZXM8L3RkPgogICAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAgICAgICAgICAgICAgICAgPHRyPgogICAgICAgICAgICAgICAgICAgICAgICA8dGQ+PGI+UHJpY2U6PC9iPjwvdGQ+PHRkPlVTRCAwIHBlciAgPC90ZD4KICAgICAgICAgICAgICAgICAgICA8L3RyPgogICAgICAgICAgICAgICAgICAgIDx0cj4KICAgICAgICAgICAgICAgICAgICAgICAgPHRkPjwvdGQ+CiAgICAgICAgICAgICAgICAgICAgICAgIDx0ZD5BbW91bnQgb2YgYXBwcm94aW1hdGVseSBVU0QgMCwyNzwvdGQ+CiAgICAgICAgICAgICAgICAgICAgPC90cj4KICAgICAgICAgICAgICAgICAgICA8dHI+CiAgICAgICAgICAgICAgICAgICAgICAgIDx0ZD48Yj5Ub3RhbCBBbW91bnQ6PC9iPjwvdGQ+CiAgICAgICAgICAgICAgICAgICAgICAgIDx0ZD4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgc3R5bGU9ImJvcmRlci1ib3R0b206ICM5OTkgc29saWQgMnB4OyBtYXJnaW46IDEwcHggMHB4Ij4gPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBcHByb3hpbWF0ZWx5IFVTRCAwLDI3CiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IHN0eWxlPSJib3JkZXItYm90dG9tOiAjOTk5IHNvbGlkIDJweDsgbWFyZ2luOiAxMHB4IDBweCI+IDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgICA8L3RkPgogICAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAgICAgICAgICAgICAgICAgPHRyPgogICAgICAgICAgICAgICAgICAgICAgICA8dGQ+PGI+US9QOjwvYj48L3RkPjx0ZD48L3RkPgogICAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAgICAgICAgICAgICAgICAgPHRyPgogICAgICAgICAgICAgICAgICAgICAgICA8dGQ+PGI+SW50ZXJjb206PC9iPjwvdGQ+PHRkPlNBVURJIFNURUVMIEdBTFZBTklTSU5HIElORFVTVFJJRVM8L3RkPgogICAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAgICAgICAgICAgICAgICAgPHRyPgogICAgICAgICAgICAgICAgICAgICAgICA8dGQ+PGI+UGF5bWVudDo8L2I+PC90ZD48dGQ+MTAwJSB1cGZyb250IGluIFVTRDwvdGQ+CiAgICAgICAgICAgICAgICAgICAgPC90cj4KICAgICAgICAgICAgICAgIDwvdGJvZHk+CiAgICAgICAgICAgICAgICAKICAgICAgICAgICAgPC90YWJsZT4KCiAgICAgICAgPC9kaXY+CiAgICAgICAgPHVsPgogICAgICAgICAgICA8bGk+CiAgICAgICAgICAgICAgICBUaGUgbWF0ZXJpYWwgbXVzdCBiZSBmcmVlIGZyb20gaW1wdXJpdGllcyBzdWNoIGFzIHdvb2QsIHBsYXN0aWNzLCBjb3R0b24gd2FzdGUsIGFzYmVzdG9zIG9yIGFzYmVzdG9zIGNvbnRhaW5pbmcgcHJvZHVjdHMsIG9yIGFzaGVzIG90aGVydGhhbiBnYWx2YW5pemluZyBhc2hlcyBtaXhlZCB3aXRoIHppbmMgYXNoZXMuCiAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgIAogICAgICAgICAgICA8bGk+CiAgICAgICAgICAgICAgICBUaGUgbWF0ZXJpYWwgc2hvdWxkIGJlIGZyZWUgb2YgcmFkaW9hY3RpdmUgcHJvZHVjdHMsIGV4cGxvc2l2ZXMgb3IgcHJvZHVjdHMsIHdoaWNoIGNvdWxkIGVuZGFuZ2VyIHRoZSBlbnZpcm9ubWVudC4KICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgPGxpPgogICAgICAgICAgICAgICAgV2VpZ2h0LCBIMjAgZGV0ZXJtaW5pYXRpb24gYW5kIGFuYWx5c2lzIHNoYWxsIGJlIGNhcnJpZWQgb3V0IHdpdGggdGhlIHBhcnRuZXJzIG9mIE1ldGFlbnRlcnByaWNzIEx0ZC4KICAgICAgICAgICAgPC9saT4KICAgICAgICA8L3VsPgoKICAgICAgICA8ZGl2IHN0eWxlPSJsaW5lLWhlaWdodDogMmVtOyBmb250LXNpemU6IDE1cHg7Ij4KICAgICAgICAgICAgV2UgdGhhbmsgeW91IGZvciBoYXZpbmcgY29uY2x1ZGVkIHRoaXMgbmV3IGJ1c2luZXNzLjxicj4KICAgICAgICAgICAgS2luZCByZWdhcmRzLAogICAgICAgIDwvZGl2PgogICAgICAgIAogICAgICAgIDxkaXY+CiAgICAgICAgICAgIGh0dHA6Ly9sb2NhbGhvc3Q6OTE5MS9lcnAtYXBpL2ZpbGVzL3NpZ25hdHVyZS5qcGcKICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IHN0eWxlPSJsaW5lLWhlaWdodDogMWVtOyBmb250LXNpemU6IDE1cHg7Ij4KICAgICAgICAgICAgUm9vdCBNb2hhbW1lZCBNb2hzaW48YnI+IFZBTElEQVIKICAgICAgICAgICAgIE1hbmFnaW5nIERpcmVjdG9yPGJyPiBWQUxJREFSCiAgICAgICAgICAgIEU6IHJvb3RAcm9vdC5jb20gbW9oYW1tZWRAbWV0YWVudGVycHJpY2VzLmNvLnVrPGJyPiBWQUxJREFSCiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBzdHlsZT0idGV4dC1hbGlnbjogY2VudGVyOyI+CiAgICAgICAgICAgIGh0dHA6Ly9sb2NhbGhvc3Q6OTE5MS9lcnAtYXBpL2ZpbGVzL2Zvb3Rlci5wbmcKICAgICAgICA8L2Rpdj4KICAgIDwvZGl2Pgo8L2JvZHk+Cgo8L2h0bWw+",
+            "active": true,
+            "generatedTypeId": null
+        }
+    ],
+    "memberIds": [],
+    "stageId": 2,
+    "comments": [],
+    "checklists": [],
+    "packingLists": [],
+    "active": true,
+    "version": 12,
+    "salesCompanyBankAccount": null,
+    "transportNotes": null,
+    "transportPriceAgreed": null,
+    "transportSpecialNotes": null,
+    "loadingDate": null,
+    "purchase": {
+        "id": 1,
+        "metaCompany": {
+            "id": 1,
+            "name": "Metaenterprices Ltd",
+            "code": "ME",
+            "countryId": 1,
+            "logoUrl": "http://localhost:9191/erp-api/files/metaenterprices.png",
+            "companyNumber": "78090",
+            "vatNumber": "55555",
+            "phoneNumber": "55 21 99887766",
+            "faxNumber": "55 21 34667866",
+            "email": "email@meta.com.uk",
+            "webSite": null,
+            "footer": "http://localhost:9191/erp-api/files/footer.png",
+            "address": {
+                "id": 1,
+                "addressName": "HOME 5",
+                "addressLine1": "Street Two",
+                "addressLine2": "1111222",
+                "city": "Corroios",
+                "state": "Amazon",
+                "postalCode": "2855-582",
+                "postalBox": "2855-582",
+                "active": null,
+                "forGoogleMapsSearch": null,
+                "representatives": [
+                    {
+                        "id": 1,
+                        "name": "Bruno de Jesus Lima",
+                        "email": "www.bjlima@gmail.com",
+                        "phone": "932 958 431 555",
+                        "type": "SALES",
+                        "version": 1
+                    }
+                ],
+                "country": {
+                    "id": 1,
+                    "name": "Brazil",
+                    "alpha2": "BR",
+                    "alpha3": "BRA",
+                    "region": "South-America",
+                    "subRegion": null,
+                    "intermediateRegion": null,
+                    "currencyName": "Brazilian Real",
+                    "currencyCode": "BRL",
+                    "currencySymbol": "R$",
+                    "vat": 10.0,
+                    "active": true,
+                    "version": 0
+                },
+                "version": 7
+            },
+            "bankAccounts": [
+                {
+                    "id": 2,
+                    "name": "ITAU",
+                    "sortCode": "54321",
+                    "accountNumber": "334455",
+                    "iban": "0927584759874983745",
+                    "swift": "2492873937492374982374",
+                    "version": 0
+                }
+            ],
+            "active": true,
+            "version": 2
+        },
+        "metaRepresentative": {
+            "id": 2,
+            "name": "JOSE",
+            "email": "jose@metal.com",
+            "phone": "67858765875",
+            "type": "SALES",
+            "version": 0
+        },
+        "contact": {
+            "productIds": [
+                1,
+                2,
+                5
+            ],
+            "id": 1,
+            "name": "CSN SIDERÚRGICA NACIONAL",
+            "initials": null,
+            "typeIds": [
+                1,
+                2
+            ],
+            "companyId": 1,
+            "vat": "AD1125",
+            "registration": "R111234",
+            "codeMeta": "BR00001",
+            "currency": null,
+            "countryId": 1,
+            "bankAccounts": [
+                {
+                    "id": 4,
+                    "name": "CITY",
+                    "sortCode": "9744",
+                    "accountNumber": "88621",
+                    "iban": "98739847239847",
+                    "swift": "39847329847239874",
+                    "version": 0
+                }
+            ],
+            "addresses": [],
+            "active": true
+        },
+        "contactRepresentative": {
+            "id": 1,
+            "name": "Bruno de Jesus Lima",
+            "email": "www.bjlima@gmail.com",
+            "phone": "932 958 431 555",
+            "type": "SALES",
+            "version": 1
+        },
+        "originAddress": {
+            "id": 1,
+            "addressName": "HOME 5",
+            "addressLine1": "Street Two",
+            "addressLine2": "1111222",
+            "city": "Corroios",
+            "state": "Amazon",
+            "postalCode": "2855-582",
+            "postalBox": "2855-582",
+            "active": null,
+            "forGoogleMapsSearch": null,
+            "representatives": [
+                {
+                    "id": 1,
+                    "name": "Bruno de Jesus Lima",
+                    "email": "www.bjlima@gmail.com",
+                    "phone": "932 958 431 555",
+                    "type": "SALES",
+                    "version": 1
+                }
+            ],
+            "country": {
+                "id": 1,
+                "name": "Brazil",
+                "alpha2": "BR",
+                "alpha3": "BRA",
+                "region": "South-America",
+                "subRegion": null,
+                "intermediateRegion": null,
+                "currencyName": "Brazilian Real",
+                "currencyCode": "BRL",
+                "currencySymbol": "R$",
+                "vat": 10.0,
+                "active": true,
+                "version": 0
+            },
+            "version": 7
+        },
+        "destinationAddress": {
+            "id": 2,
+            "addressName": "Work",
+            "addressLine1": "Street 1",
+            "addressLine2": "",
+            "city": "London",
+            "state": "Amazon",
+            "postalCode": "265265",
+            "postalBox": "098709",
+            "active": null,
+            "forGoogleMapsSearch": null,
+            "representatives": [
+                {
+                    "id": 2,
+                    "name": "JOSE",
+                    "email": "jose@metal.com",
+                    "phone": "67858765875",
+                    "type": "SALES",
+                    "version": 0
+                }
+            ],
+            "country": {
+                "id": 2,
+                "name": "United Kingdom",
+                "alpha2": "UK",
+                "alpha3": "GBR",
+                "region": "Europe",
+                "subRegion": null,
+                "intermediateRegion": null,
+                "currencyName": "Pound sterling",
+                "currencyCode": "GBR",
+                "currencySymbol": "£",
+                "vat": 10.0,
+                "active": true,
+                "version": 0
+            },
+            "version": 4
+        },
+        "products": [
+            {
+                "id": 2,
+                "product": {
+                    "id": 4,
+                    "name": "Aluminium Wires",
+                    "symbol": "ALW",
+                    "code": "222",
+                    "baseCodeAnnexIX": null,
+                    "itemSpecification": null,
+                    "euListOfWastes": null,
+                    "active": true,
+                    "hsCode": null,
+                    "uom": null
+                },
+                "status": "IN_PROGRESS",
+                "description": "Wires",
+                "quantity": 3.0,
+                "uom": "3",
+                "netWeight": 3.0,
+                "grossWeight": 3.0,
+                "priceDescription": null,
+                "addDescription": null,
+                "totalPrice": 0.27,
+                "startDate": "1706031360",
+                "endDate": "1706204160",
+                "lmePrice": 3.00,
+                "lmePricePercentage": 3.0,
+                "euListOfWastes": null,
+                "itemSpecification": null,
+                "itemDescription": null,
+                "quantityCollected": 3.0,
+                "quantityShipped": null,
+                "quantityReceived": null,
+                "pricingType": null,
+                "rate": 0.0,
+                "premium": 0.0,
+                "active": true,
+                "version": 1,
+                "quality": null,
+                "packing": null
+            }
+        ],
+        "paymentAccount": {
+            "id": 2,
+            "name": "ITAU",
+            "sortCode": "54321",
+            "accountNumber": "334455",
+            "iban": "0927584759874983745",
+            "swift": "2492873937492374982374",
+            "version": 0
+        },
+        "currency": {
+            "id": 1,
+            "description": "USD",
+            "active": true
+        },
+        "paymentType": {
+            "id": 1,
+            "description": "PAYMENT_TYPE_1",
+            "active": true
+        },
+        "paymentTermsType": {
+            "id": 1,
+            "description": "PACK_TERMS_TYPE_1",
+            "active": true
+        },
+        "dollarConvertionRate": 0.92,
+        "paymentTerms": "PAYMENT TERMS TEXT",
+        "incoterms": "INCOTERMS TEXT"
+    },
+    "sale": null
+}

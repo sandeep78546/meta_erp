@@ -1,0 +1,8 @@
+FROM openjdk:17-jdk
+VOLUME /tmp
+ARG JAR_FILE=target/*.jar
+ADD ${JAR_FILE} app.jar
+ARG JAVA_OPTS
+ENV JAVA_OPTS=${JAVA_OPTS}
+
+ENTRYPOINT [ "sh", "-c", "java --add-opens java.base/java.lang=ALL-UNNAMED $JAVA_OPTS -jar /app.jar"]

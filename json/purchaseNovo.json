@@ -1,0 +1,64 @@
+{
+  "purchase": {
+    "id": 1,
+    "metaCompany": {
+      "id": 1
+    },
+    "metaRepresentative": {
+      "id": 2
+    },
+    "contact": {
+      "id": 1
+    },
+    "contactRepresentative": {
+      "id": 1
+    },
+    "originAddress": null,
+    "destinationAddress": null,
+    "products": [
+      {
+      "product": {"id": 4},
+      "status": "IN_PROGRESS",
+      "description": "Wires",
+      "quantity": 3,
+      "uom": "3",
+      "netWeight": 3,
+      "grossWeight": 3,
+      "priceDescription": null,
+      "addDescription": null,
+      "totalPrice": 0.27,
+      "startDate": "1706031360",
+      "endDate": "1706204160",
+      "lmePrice": 3,
+      "lmePricePercentage": 3,
+      "euListOfWastes": null,
+      "itemSpecification": null,
+      "itemDescription": null,
+      "quantityCollected": 3,
+      "quantityShipped": null,
+      "quantityReceived": null,
+      "pricingType": null,
+      "rate": 0,
+      "premium": 0,
+      "active": true,
+      "version": 1,
+      "quality": null,
+      "packing": null
+        }],
+    "paymentAccount": {
+      "id": 2
+    },
+    "currency": {
+      "id": 1
+    },
+    "paymentType": {
+      "id": 1
+    },
+    "paymentTermsType": {
+      "id": 1
+    },
+    "dollarConvertionRate": 0.92,
+    "paymentTerms": "PAYMENT TERMS TEXT",
+    "incoterms": "INCOTERMS TEXT"
+  }
+}

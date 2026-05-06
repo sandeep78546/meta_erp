@@ -1,0 +1,87 @@
+microk8s kubectl -n meta-staging apply -f - <<EOF
+---
+#Deployment
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: erp-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: erp-api
+  strategy:
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+  minReadySeconds: 5
+  template:
+    metadata:
+      labels:
+        app: erp-api
+    spec:
+      containers:
+        - name: erp-api
+          image: ghcr.io/gsperim/erp-api:0.0.1-rc.2
+          imagePullPolicy: Always
+          command: ["java"]
+          args: [ "-jar", "-Dspring.profiles.active=prod", "/opt/java-projects/erp-api/app.jar" ]
+          ports:
+            - containerPort: 9191
+          resources:
+            limits:
+              cpu: 500m
+              memory: 768Mi
+            requests:
+              cpu: 250m
+              memory: 256Mi
+      restartPolicy: Always
+---
+#Service
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: erp-api
+  name: erp-api
+spec:
+  ports:
+    - name: "80"
+      port: 80
+      targetPort: 9191
+  selector:
+    app: erp-api
+---
+#Ingress
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: erp-api-ingress
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+    cert-manager.io/cluster-issuer: "lets-encrypt"
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-body-size: "100m"
+    nginx.org/client-max-body-size: "100m"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - api.metaenterprices.perim.info        
+      secretName: erp-api
+  rules:
+    - host: api.metaenterprices.perim.info
+      http:
+        paths:
+          - path: /
+            pathType: Exact
+            backend:
+              service:
+                name: erp-api
+                port:
+                  number: 80
+---
+EOF
+
+
+

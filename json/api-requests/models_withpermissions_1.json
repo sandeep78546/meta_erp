@@ -1,0 +1,328 @@
+{
+    "stages": [
+        {
+            "stageActions": [
+                {
+                    "action": {
+                        "templateType": "PURCHASE_ORDER",
+                        "template": null,
+                        "validationType": null,
+                        "name": "PURCHASE_ORDER",
+                        "id": 1
+                    },
+                    "id": 1,
+                    "triggerType": "OUT",
+                    "priority": 1
+                }
+            ],
+            "description": "CREATING",
+            "active": true,
+            "id": 1,
+            "position": 1,
+            "type": "CREATING",
+            "contracts": [
+                {
+                    "checklists": [],
+                    "comments": [],
+                    "purchaseCompany": 1,
+                    "dueDate": 1705516541,
+                    "description": "Ddd",
+                    "type": "SELL",
+                    "tags": [],
+                    "buyerContract": {},
+                    "sellerContract": {},
+                    "members": [],
+                    "orderCode": "MEBRAALP2024-0200",
+                    "id": 135,
+                    "purchaseCompanyName": "Metaenterprices Ltd"
+                }
+            ],
+            "version": 0
+        },
+        {
+            "stageActions": [
+                {
+                    "action": {
+                        "templateType": "COMMERCIAL_INVOICE",
+                        "template": null,
+                        "validationType": null,
+                        "name": "COMMERCIAL_INVOICE",
+                        "id": 9
+                    },
+                    "id": 10,
+                    "triggerType": "IN",
+                    "priority": 1
+                }
+            ],
+            "description": "ACCEPTED",
+            "active": true,
+            "id": 2,
+            "position": 2,
+            "type": "ACCEPTED",
+            "contracts": [
+                {
+                    "checklists": [],
+                    "comments": [],
+                    "purchaseCompany": 1,
+                    "dueDate": 1705413847,
+                    "description": "Desc Purchase",
+                    "type": "BUY",
+                    "tags": [],
+                    "buyerContract": {},
+                    "sellerContract": {},
+                    "members": [],
+                    "orderCode": "MEBRAALP2024-0100",
+                    "id": 100,
+                    "purchaseCompanyName": "Metaenterprices Ltd"
+                },
+                {
+                    "checklists": [],
+                    "comments": [],
+                    "purchaseCompany": 1,
+                    "dueDate": 1705677027,
+                    "description": "TGest contract",
+                    "type": "BUY_AND_SELL",
+                    "tags": [],
+                    "buyerContract": {},
+                    "sellerContract": {},
+                    "members": [],
+                    "orderCode": "MEBRAALIALW2024-0136",
+                    "id": 136,
+                    "purchaseCompanyName": "Metaenterprices Ltd"
+                },
+                {
+                    "checklists": [],
+                    "comments": [],
+                    "purchaseCompany": 1,
+                    "dueDate": 1710103529,
+                    "description": "Purchase only Contract",
+                    "type": "BUY",
+                    "tags": [],
+                    "buyerContract": {
+                        "contactId": 1,
+                        "contactName": "CSN SIDERÚRGICA NACIONAL",
+                        "id": 2
+                    },
+                    "sellerContract": {},
+                    "members": [],
+                    "orderCode": "MEBRA2024-0139",
+                    "id": 139,
+                    "purchaseCompanyName": "Metaenterprices Ltd"
+                }
+            ],
+            "version": 0
+        },
+        {
+            "stageActions": [],
+            "description": "SHIPPING PREPARING",
+            "active": true,
+            "id": 3,
+            "position": 3,
+            "type": "SHIPPING_PREPARING",
+            "contracts": [
+                {
+                    "checklists": [],
+                    "comments": [],
+                    "purchaseCompany": 1,
+                    "dueDate": 1705678617,
+                    "description": "Test",
+                    "type": "BUY_AND_SELL",
+                    "tags": [],
+                    "buyerContract": {},
+                    "sellerContract": {},
+                    "members": [],
+                    "orderCode": "MEBRAALIALP2024-0137",
+                    "id": 137,
+                    "purchaseCompanyName": "Metaenterprices Ltd"
+                }
+            ],
+            "version": 0
+        },
+        {
+            "stageActions": [
+                {
+                    "action": {
+                        "templateType": "PACKING_LIST",
+                        "template": null,
+                        "validationType": null,
+                        "name": "PACKING_LIST ",
+                        "id": 7
+                    },
+                    "id": 9,
+                    "triggerType": "IN",
+                    "priority": 1
+                }
+            ],
+            "description": "IN TRANSIT",
+            "active": true,
+            "id": 4,
+            "position": 4,
+            "type": "IN_TRANSIT",
+            "contracts": [
+                {
+                    "checklists": [],
+                    "comments": [],
+                    "purchaseCompany": 1,
+                    "dueDate": 1705413328,
+                    "description": "Desc test",
+                    "type": "BUY_AND_SELL",
+                    "tags": [],
+                    "buyerContract": {},
+                    "sellerContract": {},
+                    "members": [],
+                    "orderCode": "MEBRAALI2024-0099",
+                    "id": 99,
+                    "purchaseCompanyName": "Metaenterprices Ltd"
+                }
+            ],
+            "version": 0
+        },
+        {
+            "stageActions": [
+                {
+                    "action": {
+                        "templateType": "CONTRACT_OF_SALES",
+                        "template": null,
+                        "validationType": "CHECK_CONTRACT_OF_SALES_INTEGRITY",
+                        "name": "CONTRACT_OF_SALES",
+                        "id": 3
+                    },
+                    "id": 2,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "SPECIMEN_CONTRACT",
+                        "template": null,
+                        "validationType": null,
+                        "name": "SPECIMEN_CONTRACT",
+                        "id": 31
+                    },
+                    "id": 3,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "EXPORT_LIABILITY",
+                        "template": null,
+                        "validationType": null,
+                        "name": "EXPORT_LIABILITY",
+                        "id": 25
+                    },
+                    "id": 5,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "PROFORMA_INVOICE",
+                        "template": null,
+                        "validationType": null,
+                        "name": "PROFORMA_INVOICE",
+                        "id": 27
+                    },
+                    "id": 7,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "TRANSPORT_ORDER",
+                        "template": null,
+                        "validationType": null,
+                        "name": "TRANSPORT_ORDER",
+                        "id": 29
+                    },
+                    "id": 8,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "DEBIT_NOTE",
+                        "template": null,
+                        "validationType": null,
+                        "name": "DEBIT_NOTE",
+                        "id": 17
+                    },
+                    "id": 11,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "CERTIFICATE_OF_ANALYSIS",
+                        "template": null,
+                        "validationType": null,
+                        "name": "CERTIFICATE_OF_ANALYSIS",
+                        "id": 19
+                    },
+                    "id": 12,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "CERTIFICATE_OF_ORIGIN",
+                        "template": null,
+                        "validationType": null,
+                        "name": "CERTIFICATE_OF_ORIGIN",
+                        "id": 21
+                    },
+                    "id": 13,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "DELIVERY_NOTE",
+                        "template": null,
+                        "validationType": null,
+                        "name": "DELIVERY_NOTE",
+                        "id": 23
+                    },
+                    "id": 14,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "CREDIT_NOTE",
+                        "template": null,
+                        "validationType": null,
+                        "name": "CREDIT_NOTE",
+                        "id": 15
+                    },
+                    "id": 16,
+                    "triggerType": "IN",
+                    "priority": 1
+                },
+                {
+                    "action": {
+                        "templateType": "PSIC",
+                        "template": null,
+                        "validationType": null,
+                        "name": "PSIC ",
+                        "id": 11
+                    },
+                    "id": 17,
+                    "triggerType": "IN",
+                    "priority": 1
+                }
+            ],
+            "description": "DELIVERY",
+            "active": true,
+            "id": 5,
+            "position": 5,
+            "type": "DELIVERY",
+            "contracts": [],
+            "version": 0
+        }
+    ],
+    "description": "MODEL 1",
+    "active": true,
+    "id": 1,
+    "version": 0
+}
